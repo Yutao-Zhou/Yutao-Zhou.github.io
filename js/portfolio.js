@@ -8,6 +8,8 @@
     const themeLabel = doc.querySelector('[data-theme-label]');
     const navigation = doc.getElementById('navigation');
     const menuToggle = doc.querySelector('[data-menu-toggle]');
+    const languageSwitch = doc.querySelector('[data-language-switch]');
+    const chinese = root.lang.toLowerCase().startsWith('zh');
     const cleanup = [];
     let preference = null;
     let systemTheme;
@@ -31,15 +33,21 @@
     function applyTheme(theme) {
       root.dataset.theme = theme;
       const dark = theme === 'dark';
+      const themeName = dark ? 'Light' : 'Dark';
+      const chineseThemeName = dark ? '浅色' : '深色';
       if (themeToggle) {
         themeToggle.hidden = false;
         themeToggle.setAttribute('aria-pressed', String(dark));
         themeToggle.setAttribute(
           'aria-label',
-          `Switch to ${dark ? 'light' : 'dark'} mode`
+          chinese
+            ? `切换到${chineseThemeName}模式`
+            : `Switch to ${themeName.toLowerCase()} mode`
         );
       }
-      if (themeLabel) themeLabel.textContent = dark ? 'Light' : 'Dark';
+      if (themeLabel) {
+        themeLabel.textContent = chinese ? chineseThemeName : themeName;
+      }
       const browserColor = doc.querySelector('meta[name="theme-color"]');
       browserColor?.setAttribute('content', dark ? '#0d1011' : '#f8f9fc');
     }
@@ -73,43 +81,42 @@
       applyTheme(preference || automaticTheme());
     });
 
-    function closeMenu(restoreFocus = false) {
-      if (!menuToggle || !navigation) return;
-      menuToggle.setAttribute('aria-expanded', 'false');
-      menuToggle.setAttribute('aria-label', 'Open navigation menu');
-      navigation.dataset.open = 'false';
+    function setMenuOpen(open, restoreFocus = false) {
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute(
+        'aria-label',
+        chinese
+          ? `${open ? '关闭' : '打开'}导航菜单`
+          : `${open ? 'Close' : 'Open'} navigation menu`
+      );
+      navigation.dataset.open = String(open);
       if (restoreFocus) menuToggle.focus();
     }
 
     if (menuToggle && navigation) {
       menuToggle.hidden = false;
       listen(menuToggle, 'click', () => {
-        const open = menuToggle.getAttribute('aria-expanded') !== 'true';
-        menuToggle.setAttribute('aria-expanded', String(open));
-        menuToggle.setAttribute(
-          'aria-label',
-          `${open ? 'Close' : 'Open'} navigation menu`
-        );
-        navigation.dataset.open = String(open);
+        setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
       });
       listen(navigation, 'click', (event) => {
-        if (event.target.closest('a')) closeMenu();
+        if (event.target.closest('a')) setMenuOpen(false);
       });
       listen(doc, 'keydown', (event) => {
         if (
           event.key === 'Escape' &&
           menuToggle.getAttribute('aria-expanded') === 'true'
         ) {
-          closeMenu(true);
+          setMenuOpen(false, true);
         }
       });
       const desktop = win.matchMedia?.('(min-width: 760px)');
       listen(desktop, 'change', (event) => {
-        if (event.matches) closeMenu();
+        if (event.matches) setMenuOpen(false);
       });
     }
 
     function revealHashTarget() {
+      if (languageSwitch) languageSwitch.hash = win.location.hash;
       if (!win.location.hash) return;
       let id;
       try {

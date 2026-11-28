@@ -2,15 +2,15 @@
 
 Personal website at [yutaozhou.com](https://yutaozhou.com/), published from the `main` branch with GitHub Pages.
 
-The homepage is a buildless static page. Edit `index.html`, `css/portfolio.css`, and `js/portfolio.js` directly. Existing project assets and downloadable reports remain in `images/`, `gif/`, and `files/`.
+The homepage is served as static HTML in English at `/` (`index.html`) and Simplified Chinese at `/zh/` (`zh/index.html`). Edit content in both files and use matching section and project IDs so language links can carry the current anchor across pages. Both pages share `css/portfolio.css`, `js/portfolio.js`, and the project assets and downloads.
 
-When changing the stylesheet, update its `?v=` cache key in `index.html` to the first 12 characters of the stylesheet's SHA-256 hash. This keeps cached CSS aligned with the current page markup.
+When changing the shared stylesheet or script, set its `?v=` cache key in both HTML files to the first 12 characters of the asset's SHA-256 hash.
 
 ## Appearance and content
 
 - Light mode uses a blue and white palette. Dark mode uses charcoal and lime.
 - The initial theme follows the visitor's system preference. The header switch stores an explicit choice under `portfolio-theme` in browser local storage.
-- All 13 project descriptions and 9 experience entries remain available in expandable sections. Direct links to project details automatically expand the relevant sections.
+- Project descriptions and experience entries are available in expandable sections. Direct links to project details automatically expand the relevant sections.
 - The contact form continues to use the existing Formspree endpoint.
 - The footer links to `legacy.html`, a complete snapshot of the previous homepage. Its original CSS, scripts, images, and downloads are retained.
 

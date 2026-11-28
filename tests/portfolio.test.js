@@ -2,6 +2,10 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { initPortfolio } = require('../js/portfolio');
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+const chineseHtml = fs.readFileSync(
+  path.join(__dirname, '..', 'zh', 'index.html'),
+  'utf8'
+);
 
 describe('Portfolio themes and navigation', () => {
   let destroy;
@@ -11,6 +15,7 @@ describe('Portfolio themes and navigation', () => {
   beforeEach(() => {
     document.documentElement.innerHTML = html.slice(html.indexOf('<head>'));
     document.documentElement.className = 'js';
+    document.documentElement.lang = 'en';
     delete document.documentElement.dataset.theme;
     localStorage.clear();
     history.replaceState(null, '', '/');
@@ -37,6 +42,8 @@ describe('Portfolio themes and navigation', () => {
     destroy = initPortfolio(document, window);
   };
   const toggle = () => document.querySelector('[data-theme-toggle]');
+  const languageHref = () => document.querySelector('[data-language-switch]').href;
+  const pageUrl = (pathname) => new URL(pathname, window.location.origin).href;
   const theme = () => document.documentElement.dataset.theme;
   const changeSystem = (dark) => {
     systemTheme.matches = dark;
@@ -151,6 +158,39 @@ describe('Portfolio themes and navigation', () => {
     expect(
       document.getElementById('project-nyc-subway-traffic-analysis')
     ).toHaveAttribute('open');
+  });
+
+  test('carries the current anchor to the other language when navigating', () => {
+    history.replaceState(null, '', '/#experience');
+    start();
+    expect(languageHref()).toBe(pageUrl('/zh/#experience'));
+    history.replaceState(null, '', '/#contact');
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+    expect(languageHref()).toBe(pageUrl('/zh/#contact'));
+    history.replaceState(null, '', '/');
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+    expect(languageHref()).toBe(pageUrl('/zh/'));
+  });
+
+  test('shares project anchors across languages and localizes the Chinese controls', () => {
+    const chinese = new DOMParser().parseFromString(chineseHtml, 'text/html');
+    const ids = (doc) => [...doc.querySelectorAll('main [id]')].map((node) => node.id);
+    expect(ids(chinese)).toEqual(ids(document));
+    expect(chinese.documentElement.lang).toBe('zh-CN');
+    document.documentElement.innerHTML = chineseHtml.slice(chineseHtml.indexOf('<head>'));
+    document.documentElement.lang = chinese.documentElement.lang;
+    const project = '#project-nyc-subway-traffic-analysis';
+    history.replaceState(null, '', `/zh/${project}`);
+    start();
+    expect(languageHref()).toBe(pageUrl(`/${project}`));
+    expect(document.querySelector(project)).toHaveAttribute('open');
+    expect(toggle()).toHaveAccessibleName('切换到深色模式');
+    toggle().click();
+    expect(toggle()).toHaveAccessibleName('切换到浅色模式');
+    const menu = document.querySelector('[data-menu-toggle]');
+    expect(menu).toHaveAccessibleName('打开导航菜单');
+    menu.click();
+    expect(menu).toHaveAccessibleName('关闭导航菜单');
   });
 
   test('opens a disclosure when its own ID is the navigation target', () => {

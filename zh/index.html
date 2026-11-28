@@ -1,0 +1,1828 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Yutao Zhou，AI 原生工程师，现任亚马逊云科技（AWS）软件开发工程师 II。了解我在分布式系统、云基础设施和实用 AI 方面的项目与工作经历。"
+    />
+    <meta name="theme-color" content="#f8f9fc" />
+    <meta
+      property="og:title"
+      content="Yutao Zhou · AI 原生工程师与系统开发者"
+    />
+    <meta
+      property="og:description"
+      content="构建可靠、可扩展的系统。探索 AI 工程、分布式系统和实用工具。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://yutaozhou.com/zh/" />
+    <meta property="og:image" content="https://yutaozhou.com/images/me.jpeg" />
+    <link rel="canonical" href="https://yutaozhou.com/zh/" />
+    <link rel="alternate" hreflang="en" href="https://yutaozhou.com/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://yutaozhou.com/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://yutaozhou.com/" />
+    <link
+      rel="icon"
+      href="/favicon.ico?v=d7a98a8d550d"
+      sizes="16x16 32x32 48x48"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg?v=921851ff93b7"
+      sizes="any"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var theme;
+        try {
+          theme = localStorage.getItem('portfolio-theme');
+        } catch (error) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+        }
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.classList.replace('no-js', 'js');
+      })();
+    </script>
+    <link rel="stylesheet" href="/css/portfolio.css?v=7cd492e9a943" />
+    <script src="/js/portfolio.js?v=c8c52e7a1315" defer></script>
+    <title>Yutao Zhou · AI 原生工程师与系统开发者</title>
+    <script defer src="/js/site-analytics.js" data-project="portfolio" referrerpolicy="no-referrer"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#main-content" aria-label="Yutao Zhou 首页">
+          <svg
+            class="brand-mark"
+            viewBox="0 0 34 34"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M2 5h8l5 8-4 7L2 5Zm13 0h8L9 29H1L15 5Zm10 0h8L19 29h-8L25 5ZM23 22h10v7H19l4-7Z"
+            />
+          </svg>
+          <span>Yutao Zhou</span>
+        </a>
+        <nav
+          class="site-nav"
+          id="navigation"
+          aria-label="主导航"
+          data-open="false"
+        >
+          <a href="#projects">作品</a>
+          <a href="#experience">经历</a>
+          <a href="#about">关于我</a>
+          <a href="https://github.com/Yutao-Zhou">GitHub</a>
+          <a href="https://www.linkedin.com/in/yutao-zhou">LinkedIn</a>
+          <a href="/CV_CN/"
+            >中文简历</a
+          >
+        </nav>
+        <div class="header-controls">
+          <a class="language-switch" data-language-switch href="/" lang="en" hreflang="en">English</a>
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="切换到深色模式"
+            aria-pressed="false"
+            hidden
+          >
+            <svg
+              class="theme-moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 14.3A8.7 8.7 0 0 1 9.7 4 8.7 8.7 0 1 0 20 14.3Z"
+              /></svg
+            ><svg
+              class="theme-sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1m0-15.6-2.1 2.1M6.3 17.7l-2.1 2.1"
+              /></svg
+            ><span data-theme-label>深色</span>
+          </button>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-menu-toggle
+            aria-label="打开导航菜单"
+            aria-expanded="false"
+            aria-controls="navigation"
+            hidden
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">AI 原生工程师 / 系统开发者</p>
+          <h1 id="hero-title">
+            <span>可靠的系统。</span> <span>为规模化而建。</span>
+          </h1>
+          <p class="hero-description">
+            <strong>亚马逊云科技（AWS）软件开发工程师 II。</strong><br />我构建具有多区域冗余能力的可靠分布式系统。AI 是我日常工程流程的核心。
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#projects"
+              >浏览我的作品
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                aria-hidden="true"
+              >
+                <path d="M12 4v16m-6-6 6 6 6-6" /></svg
+            ></a>
+            <a class="text-link" href="#contact"
+              >联系我
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <svg viewBox="0 0 460 325" fill="none" aria-hidden="true">
+            <defs>
+              <pattern
+                id="network-grid"
+                width="22"
+                height="22"
+                patternUnits="userSpaceOnUse"
+              >
+                <path class="diagram-grid" d="M22 0H0V22" stroke-width="0.6" />
+              </pattern>
+            </defs>
+            <rect
+              x="18"
+              y="3"
+              width="435"
+              height="312"
+              fill="url(#network-grid)"
+            />
+            <path
+              class="diagram-line"
+              d="M230 63v43M230 106H84v66m146-66h146v66M84 210v54h292v-54M230 210v54"
+            />
+            <path
+              class="diagram-active"
+              d="M230 63v43h146v66M230 106H84v66M230 106v66"
+            />
+            <path
+              class="diagram-line"
+              stroke-dasharray="3 5"
+              d="M230 298V264M37 190H18v-80h26M423 190h20v-80h-27"
+            />
+            <rect
+              class="diagram-node"
+              x="172"
+              y="20"
+              width="116"
+              height="43"
+              rx="5"
+            />
+            <path class="diagram-icon" d="M188 33h17v11h-17zM193 48h7m-3-4v4" />
+            <text class="diagram-label" x="217" y="46">请求</text>
+            <rect
+              class="diagram-node"
+              x="29"
+              y="172"
+              width="111"
+              height="43"
+              rx="5"
+            />
+            <path class="diagram-icon" d="m47 187 5 5-5 5m7 0h8" />
+            <text class="diagram-label" x="72" y="198">工作流</text>
+            <rect
+              class="diagram-node"
+              x="175"
+              y="172"
+              width="111"
+              height="43"
+              rx="5"
+            />
+            <path
+              class="diagram-icon"
+              d="m192 185 10-5 10 5-10 5-10-5Zm0 6 10 5 10-5m-20 6 10 5 10-5"
+            />
+            <text class="diagram-label" x="220" y="198">计算</text>
+            <rect
+              class="diagram-node"
+              x="321"
+              y="172"
+              width="111"
+              height="43"
+              rx="5"
+            />
+            <ellipse class="diagram-icon" cx="345" cy="186" rx="8" ry="4" />
+            <path
+              class="diagram-icon"
+              d="M337 186v12c0 5 16 5 16 0v-12m-16 6c0 5 16 5 16 0"
+            />
+            <text class="diagram-label" x="360" y="198">存储</text>
+            <rect
+              class="diagram-node"
+              x="176"
+              y="278"
+              width="108"
+              height="34"
+              rx="5"
+            />
+            <text class="diagram-label" x="230" y="299" text-anchor="middle">扩展与适应</text>
+            <circle class="diagram-dot" cx="230" cy="106" r="4" />
+            <circle class="diagram-dot" cx="84" cy="139" r="3" />
+            <circle class="diagram-dot" cx="376" cy="139" r="3" />
+            <circle class="diagram-dot" cx="230" cy="264" r="3" />
+            <path
+              class="diagram-icon"
+              d="m38 79 17-9 17 9-17 9-17-9Zm0 0v20l17 9 17-9V79m-17 9v20"
+            />
+            <path
+              class="diagram-icon"
+              d="M363 64c0-9 8-15 17-13 5-19 33-15 35 3 18-2 25 23 9 30h-57c-10-3-13-14-4-20Z"
+            />
+          </svg>
+          <figcaption class="diagram-caption">
+            从基础设施到日常工具。
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="projects" aria-labelledby="work-heading">
+        <div class="section-heading">
+          <h2 class="section-label" id="work-heading">
+            <span>01 /</span> 精选项目
+          </h2>
+          <a href="#project-library">查看所有项目详情 ↗</a>
+        </div>
+        <article class="feature-project" id="clawbot-market-insights">
+          <div class="feature-copy">
+            <p class="eyebrow">重点项目</p>
+            <h3>ClawBot</h3>
+            <p class="feature-subtitle">美股盘前晨报</p>
+            <p class="feature-description">
+              每日发布 AI 辅助生成的中英文盘前晨报，梳理关键新闻、板块动向和值得关注的风险。
+            </p>
+            <p class="project-meta">React / Vite / AI</p>
+            <div class="project-actions">
+              <a class="text-link" href="https://yutaozhou.com/finance/"
+                >阅读盘前晨报
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a
+                class="source-link"
+                href="https://github.com/Yutao-Zhou/finance"
+                >源码</a
+              >
+            </div>
+          </div>
+          <div class="feature-visual">
+            <a
+              class="feature-screen"
+              href="https://yutaozhou.com/finance/"
+              aria-label="打开 ClawBot 美股市场洞察"
+              ><img
+                src="/images/clawbot-market-insights.jpg?v=a3103f620502"
+                alt="ClawBot 盘前晨报界面，显示盘前行情、AI 摘要和关注事项"
+                width="1265"
+                height="712"
+                decoding="async"
+                fetchpriority="high"
+            /></a>
+          </div>
+        </article>
+        <article class="feature-project" id="earnings-lens">
+          <div class="feature-copy">
+            <h3>Earnings Lens</h3>
+            <p class="feature-subtitle">季度财报研究</p>
+            <p class="feature-description">
+              中英文美股财报研究。查看季度业绩、比较不同财季，并追溯关键数据和分析所依据的公司披露。
+            </p>
+            <p class="project-meta">Node.js / JSON Schema / GitHub Pages</p>
+            <div class="project-actions">
+              <a class="text-link" href="https://yutaozhou.com/earnings-lens/"
+                >查看 Earnings Lens</a
+              ><a class="source-link" href="https://github.com/Yutao-Zhou/earnings-lens"
+                >源码</a
+              ><a class="source-link" href="#project-earnings-lens"
+                >项目详情</a
+              >
+            </div>
+          </div>
+          <div class="feature-visual">
+            <a
+              class="feature-screen"
+              href="https://yutaozhou.com/earnings-lens/"
+              aria-label="打开 Earnings Lens"
+              ><img
+                src="/images/earnings-lens.png"
+                alt="Earnings Lens 界面，显示英伟达季度业绩、关键指标、资料覆盖范围和原始依据链接"
+                width="2269"
+                height="1353"
+                loading="lazy"
+                decoding="async"
+            /></a>
+          </div>
+        </article>
+        <article class="feature-project" id="nestwise-mortgage-planner">
+          <div class="feature-copy">
+            <p class="eyebrow">购房工具</p>
+            <h3>Nestwise</h3>
+            <p class="feature-subtitle">让购房决策更清晰</p>
+            <p class="feature-description">
+              支持中英文的房贷规划工具，可估算月供、模拟额外还款、重新摊销和再融资，并比较买房与租房。
+            </p>
+            <p class="project-meta">React / TypeScript / Vite</p>
+            <div class="project-actions">
+              <a class="text-link" href="https://yutaozhou.com/house_shopping/"
+                >体验 Nestwise
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" /></svg></a
+              ><a
+                class="source-link"
+                href="https://github.com/Yutao-Zhou/house_shopping"
+                >源码</a
+              ><a class="source-link" href="#project-nestwise-mortgage-planner"
+                >项目详情 ↗</a
+              >
+            </div>
+          </div>
+          <div class="feature-visual">
+            <a
+              class="feature-screen"
+              href="https://yutaozhou.com/house_shopping/"
+              aria-label="打开 Nestwise 房贷规划工具"
+              ><img
+                src="/images/nestwise-wide.png"
+                alt="Nestwise 深色界面，显示购房参数、每月住房支出明细和贷款余额图表"
+                width="2289"
+                height="1350"
+                loading="lazy"
+                decoding="async"
+            /></a>
+          </div>
+        </article>
+        <div class="project-pair">
+          <article class="project-card">
+            <div class="project-title">
+              <h3>纽约地铁客流</h3>
+              <a
+                href="https://github.com/Yutao-Zhou/New_York_Subway_Analysis"
+                aria-label="在 GitHub 查看纽约地铁客流项目"
+                >GitHub</a
+              >
+            </div>
+            <p>从每一座地铁站，看城市如何流动。</p>
+            <div class="project-meta">数据可视化 / Flask / Spark</div>
+            <a
+              class="project-visual"
+              href="https://youtu.be/UJwvTxSsdaU"
+              aria-label="观看纽约地铁客流项目演示"
+              ><svg
+                viewBox="0 0 580 283"
+                role="img"
+                aria-labelledby="subway-illustration-title"
+              >
+                <title id="subway-illustration-title">
+                  纽约地铁客流项目的线路示意图和客流图表
+                </title>
+                <rect width="580" height="283" fill="var(--subtle)" />
+                <path
+                  d="M0 14 172 0 78 283H0ZM309 0h76L268 283h-75Z"
+                  fill="var(--accent-soft)"
+                />
+                <g
+                  stroke="var(--diagram-line)"
+                  stroke-width="0.6"
+                  opacity="0.55"
+                >
+                  <path
+                    d="M75 0 0 225m210-225L115 283M270 0l-99 283M12 60h294M0 100h292M0 140h275M0 180h256M0 220h240"
+                  />
+                </g>
+                <g
+                  fill="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="3"
+                >
+                  <path
+                    d="M159-6 136 44v43l-23 29v49l-29 40v78"
+                    stroke="var(--accent)"
+                  />
+                  <path
+                    d="M231-8v46l-38 46v61l-40 50v43l-19 45"
+                    stroke="#22a3a5"
+                  />
+                  <path
+                    d="M298-4 267 45v39l-39 47v53l-38 49v50"
+                    stroke="var(--accent)"
+                    opacity="0.6"
+                  />
+                </g>
+                <g
+                  fill="var(--surface)"
+                  stroke="var(--accent)"
+                  stroke-width="2"
+                >
+                  <circle cx="136" cy="44" r="4" />
+                  <circle cx="136" cy="87" r="4" />
+                  <circle cx="113" cy="124" r="4" />
+                  <circle cx="113" cy="162" r="4" />
+                  <circle cx="84" cy="207" r="4" />
+                  <circle cx="84" cy="245" r="4" />
+                  <circle cx="267" cy="45" r="4" />
+                  <circle cx="228" cy="136" r="4" />
+                  <circle cx="228" cy="177" r="4" />
+                  <circle cx="190" cy="234" r="4" />
+                </g>
+                <g fill="var(--surface)" stroke="#22a3a5" stroke-width="2">
+                  <circle cx="231" cy="35" r="4" />
+                  <circle cx="193" cy="87" r="4" />
+                  <circle cx="193" cy="141" r="4" />
+                  <circle cx="153" cy="194" r="4" />
+                  <circle cx="153" cy="235" r="4" />
+                </g>
+                <text
+                  x="344"
+                  y="55"
+                  fill="var(--ink)"
+                  font-family="Manrope, sans-serif"
+                  font-size="13"
+                  font-weight="700"
+                >
+                  流动的纽约
+                </text>
+                <text
+                  x="344"
+                  y="78"
+                  fill="var(--muted)"
+                  font-family="IBM Plex Mono, monospace"
+                  font-size="8"
+                >
+                  MTA / 客流分析
+                </text>
+                <g fill="var(--accent)">
+                  <rect
+                    x="346"
+                    y="174"
+                    width="17"
+                    height="32"
+                    rx="1"
+                    opacity="0.35"
+                  />
+                  <rect
+                    x="372"
+                    y="152"
+                    width="17"
+                    height="54"
+                    rx="1"
+                    opacity="0.45"
+                  />
+                  <rect
+                    x="398"
+                    y="117"
+                    width="17"
+                    height="89"
+                    rx="1"
+                    opacity="0.85"
+                  />
+                  <rect
+                    x="424"
+                    y="135"
+                    width="17"
+                    height="71"
+                    rx="1"
+                    opacity="0.65"
+                  />
+                  <rect
+                    x="450"
+                    y="158"
+                    width="17"
+                    height="48"
+                    rx="1"
+                    opacity="0.5"
+                  />
+                  <rect
+                    x="476"
+                    y="180"
+                    width="17"
+                    height="26"
+                    rx="1"
+                    opacity="0.35"
+                  />
+                </g>
+                <path d="M342 213h165" stroke="var(--diagram-line)" />
+                <circle cx="350" cy="240" r="3" fill="var(--accent)" />
+                <text
+                  x="362"
+                  y="243"
+                  fill="var(--muted)"
+                  font-family="Manrope, sans-serif"
+                  font-size="9"
+                >
+                  线路、车站与客流规律
+                </text>
+              </svg></a
+            >
+            <div class="project-footnote">
+              <a href="https://youtu.be/UJwvTxSsdaU">观看演示 ↗</a
+              ><a href="#project-nyc-subway-traffic-analysis"
+                >项目详情 ↗</a
+              >
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-title">
+              <h3>二手车数据探索</h3>
+              <a
+                href="https://github.com/Yutao-Zhou/Used_Car_Analysis"
+                aria-label="在 GitHub 查看二手车数据探索项目"
+                >GitHub</a
+              >
+            </div>
+            <p>让大规模数据更容易查询和理解。</p>
+            <div class="project-meta">Streamlit / 数据探索 / 自然语言处理</div>
+            <a
+              class="project-visual"
+              href="https://github.com/Yutao-Zhou/Used_Car_Analysis"
+              aria-label="查看二手车数据分析项目源码"
+              ><img
+                src="/images/Used_Car.png"
+                alt="二手车数据探索应用的车辆数据可视化界面"
+                width="1000"
+                height="600"
+                loading="lazy"
+                decoding="async"
+            /></a>
+            <div class="project-footnote">
+              <a href="https://github.com/Yutao-Zhou/Used_Car_Analysis"
+                >查看源码</a
+              ><a href="#project-used-car-data-visualization-web-application"
+                >项目详情 ↗</a
+              >
+            </div>
+          </article>
+        </div>
+        <details class="disclosure library" id="project-library">
+          <summary>
+            <span
+              >展开项目库
+              <span class="library-count">15 个项目</span></span
+            >
+          </summary>
+          <div class="library-inner">
+            <h3 class="library-group-title">个人项目</h3>
+            <details class="disclosure archive-project" id="project-earnings-lens">
+              <summary>Earnings Lens</summary>
+              <div class="detail-body">
+                <p class="detail-subtitle">独立项目</p>
+                <img
+                  class="archive-image"
+                  src="/images/earnings-lens.png"
+                  alt="Earnings Lens 季度财报研究仪表板和来源依据面板"
+                  width="2269"
+                  height="1353"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <ul>
+                  <li>
+                    开发了中英文财报库，支持公司搜索、财季选择、财务数据表和历史趋势图。
+                  </li>
+                  <li>
+                    为关键指标和分析附上原始披露链接，并标明每份报告覆盖的资料范围及信息截止时间。
+                  </li>
+                  <li>
+                    使用 OpenClaw 收集资料并生成研究报告。Node.js 构建流程校验结构化报告，并将数据嵌入由 GitHub Pages 发布的静态页面。
+                  </li>
+                  <li>
+                    <a href="https://yutaozhou.com/earnings-lens/">查看 Earnings Lens</a>
+                    ·
+                    <a href="https://github.com/Yutao-Zhou/earnings-lens">在 GitHub 查看源码</a>
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details
+              class="disclosure archive-project"
+              id="project-nestwise-mortgage-planner"
+            >
+              <summary>Nestwise 房贷规划</summary>
+              <div class="detail-body">
+                <p class="detail-subtitle">独立项目</p>
+                <img
+                  class="archive-image"
+                  src="/images/nestwise-wide.png"
+                  alt="Nestwise 房贷规划项目预览"
+                  width="2289"
+                  height="1350"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <ul>
+                  <li>
+                    开发了固定利率房贷规划工具，支持估算每月住房支出、模拟额外还款、查看摊销计划和导出 CSV。
+                  </li>
+                  <li>
+                    增加了重新摊销、再融资以及买房与租房的模拟，可比较不同方案的还款额、利息和预计净资产变化。
+                  </li>
+                  <li>
+                    支持中英文、浅色和深色主题、保存并比较方案，以及通过链接分享计算结果。输入与已保存的方案保留在浏览器中。
+                  </li>
+                  <li>
+                    使用 React、TypeScript 和 Vite 开发，并通过 GitHub Pages 发布。
+                  </li>
+                  <li>
+                    <a href="https://yutaozhou.com/house_shopping/"
+                      >体验 Nestwise</a
+                    >
+                    ·
+                    <a href="https://github.com/Yutao-Zhou/house_shopping"
+                      >在 GitHub 查看源码</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details
+              class="disclosure archive-project"
+              id="project-clawbot-us-market-insights"
+            >
+              <summary>ClawBot 美股市场洞察</summary>
+              <div class="detail-body">
+                <p class="detail-subtitle">独立项目</p>
+                <img
+                  class="archive-image"
+                  src="/images/clawbot-market-insights.jpg?v=a3103f620502"
+                  alt="ClawBot 美股市场洞察项目预览"
+                  width="540"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <ul>
+                  <li>
+                    构建了 AI 辅助的美股盘前晨报，涵盖关键新闻、板块动向、盘前指标和宏观风险。
+                  </li>
+                  <li>
+                    支持中英文、历史报告搜索和浅色、深色主题。
+                  </li>
+                  <li>
+                    使用 React 和 Vite 开发，报告采用结构化 JSON，并通过 GitHub Pages 发布。
+                  </li>
+                  <li>
+                    <a href="https://yutaozhou.com/finance/"
+                      >阅读盘前晨报</a
+                    >
+                    ·
+                    <a href="https://github.com/Yutao-Zhou/finance"
+                      >在 GitHub 查看源码</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details
+              class="disclosure archive-project"
+              id="project-javascript-and-react-web-application-series"
+            >
+              <summary>JavaScript 与 React 网页应用系列</summary>
+              <div class="detail-body">
+                <p class="detail-subtitle">独立项目</p>
+                <img
+                  class="archive-image"
+                  src="/images/javascriptReact.png"
+                  alt="JavaScript 与 React 网页应用系列预览"
+                  width="540"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <ul>
+                  <li>
+                    全部源码见
+                    <a href="https://github.com/Yutao-Zhou/JaveScript-Apps"
+                      >GitHub 仓库</a
+                    >。
+                  </li>
+                  <li>
+                    天气应用支持点击温度切换单位，背景会随天气变化，也支持定位和搜索。使用原生 JavaScript、CSS 和 HTML 开发。打开
+                    <a
+                      href="https://yutao-zhou.github.io/JaveScript-Apps/html/weather.html"
+                      >天气应用</a
+                    >。
+                  </li>
+                  <li>
+                    待办应用使用浏览器本地存储保存列表，提供动画和交互效果。使用原生 JavaScript、CSS 和 HTML 开发。打开
+                    <a
+                      href="https://yutao-zhou.github.io/JaveScript-Apps/html/todo.html"
+                      >待办应用</a
+                    >。
+                  </li>
+                  <li>
+                    使用 React 开发的在线计算器。打开
+                    <a href="https://yutao-zhou.github.io/calculator/"
+                      >计算器</a
+                    >。
+                  </li>
+                  <li>
+                    使用原生 JavaScript、CSS 和 HTML 开发的倒计时工具。打开
+                    <a
+                      href="https://yutao-zhou.github.io/JaveScript-Apps/index.html"
+                      >倒计时工具</a
+                    >。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details
+              class="disclosure archive-project"
+              id="project-nlp-model-s-comparison-in-key-phrase-extraction-web-application"
+            >
+              <summary>
+                关键词提取应用中的自然语言处理模型对比
+              </summary>
+              <div class="detail-body">
+                <p class="detail-subtitle">合作项目</p>
+                <img
+                  class="archive-image"
+                  src="/images/Keyphrase.png"
+                  alt="关键词提取模型对比应用预览"
+                  width="540"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <ul>
+                  <li>
+                    对比监督、无监督和基于 BERT 的无监督模型在商业文本关键词提取中的输出。支持自定义文本和参数，整体运行时间通常不到 1 秒。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details
+              class="disclosure archive-project"
+              id="project-used-car-data-visualization-web-application"
+            >
+              <summary>二手车数据可视化应用</summary>
+              <div class="detail-body">
+                <p class="detail-subtitle">独立项目</p>
+                <img
+                  class="archive-image"
+                  src="/images/Used_Car.png"
+                  alt="二手车数据可视化应用预览"
+                  width="540"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <ul>
+                  <li>
+                    全部源码见<a
+                      href="https://github.com/Yutao-Zhou/Used_Car_Analysis"
+                      >GitHub 仓库</a
+                    >。
+                  </li>
+                  <li>
+                    使用 Streamlit 构建，借助 Dask、Pandas 和 NumPy 对约 36.5 万条数据进行筛选与缓存。
+                  </li>
+                  <li>
+                    使用 Plotly、Leafmap 和 Pydeck 等工具，提供热力底图上的散点图（可选底图超过 100 种）、饼图和带趋势线的散点图。
+                  </li>
+                  <li>
+                    通过 GET 请求调用美国国家公路交通安全管理局（NHTSA）的 API，实现车辆识别码（VIN）查询。
+                  </li>
+                  <li>
+                    使用 spaCy 从车源描述中提取关键词，并根据 VIN 查询结果生成词云。查询、关键词提取和词云生成通常共耗时约 2 秒，预计不超过 5 秒。
+                  </li>
+                  <li>
+                    使用 GeoPy 进行地理编码，并按用户指定距离筛选数据。一次查询通常不到 0.5 秒，视设置预计不超过 3 秒。
+                  </li>
+                  <li>
+                    增加了基于 Cookie 的登录页面。应用曾部署在个人服务器上并配置域名跳转，后因预算原因停止托管。
+                  </li>
+                  <li>
+                    曾通过 requests 测试 Google Maps API 的地理编码，后因费用（每 1,000 次查询 5 美元）停用。
+                  </li>
+                  <li>
+                    曾使用 Docker 和 YAML 将网站部署至 Google Cloud Platform，后因 App Engine 免费账户的每日出站流量上限停止使用。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <div id="academic-projects">
+              <h3 class="library-group-title">
+                学术与研究项目
+              </h3>
+              <details
+                class="disclosure archive-project"
+                id="project-concert-buddy"
+              >
+                <summary>Concert Buddy</summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">
+                    COMS 6156 云计算课程项目
+                  </p>
+                  <img
+                    class="archive-image"
+                    src="/images/CICD.png"
+                    alt="Concert Buddy 项目预览"
+                    width="540"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul>
+                    <li>
+                      实现了微服务架构，各微服务均提供支持增删改查的 REST API。
+                    </li>
+                    <li>
+                      使用 Java 和 Spring Boot 开发演唱会微服务，部署至 Google App Engine，并接入 GCP Cloud SQL 上的 PostgreSQL。
+                    </li>
+                    <li>
+                      在演唱会微服务中接入 Ticketmaster API，同步和管理演出信息。
+                    </li>
+                    <li>
+                      使用 GCP Cloud Build 实现持续集成与持续部署（CI/CD），由新的代码提交触发自动构建和部署。
+                    </li>
+                    <li>
+                      配置 AWS API Gateway 和聚合服务，将请求路由至各个微服务。
+                    </li>
+                    <li>
+                      使用 AWS S3 和 CloudFront 作为内容分发网络（CDN），降低前端资源的加载延迟。
+                    </li>
+                    <li>
+                      接入 Google 账号单点登录（SSO）。
+                    </li>
+                    <li>
+                      使用 Spring Boot 开发用户微服务，通过 Docker 部署至 EC2，并使用 AWS RDS 上的 PostgreSQL。
+                    </li>
+                    <li>
+                      使用 Spring Boot 开发搜索微服务，部署至 EC2，并使用 DynamoDB 存储数据。
+                    </li>
+                    <li>
+                      全部源码见
+                      <a href="https://github.com/Yutao-Zhou/Concert_Buddy_All"
+                        >GitHub 仓库</a
+                      >。
+                    </li>
+                    <li>
+                      <a href="https://youtu.be/MCAkOsiSVOs?si=MA0G7zxnbfRMKl52"
+                        >在 YouTube 观看项目演示</a
+                      >
+
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details
+                class="disclosure archive-project"
+                id="project-nyc-subway-traffic-analysis"
+              >
+                <summary>纽约地铁客流分析</summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">
+                    ELEN 6889 大规模流数据分析课程项目
+                  </p>
+
+                  <ul>
+                    <li>
+                      构建了全栈 RESTful 网页应用，在交互式地图上展示各地铁站的进出站客流。
+                    </li>
+                    <li>
+                      使用 JavaScript 编写前端，用户可通过滑块选择时间。地图显示相应时段的数据，侧栏列出客流量排名前十的车站。
+                    </li>
+                    <li>
+                      交互式地图的数据均从 Python Flask 编写的后端 REST API 实时获取。
+                    </li>
+                    <li>
+                      从 MTA 网站分批采集数据，并用 Spark 预处理。
+                    </li>
+                    <li>
+                      全部源码见
+                      <a
+                        href="https://github.com/Yutao-Zhou/New_York_Subway_Analysis"
+                        >GitHub 仓库</a
+                      >。
+                    </li>
+                    <li>
+                      <a href="https://youtu.be/UJwvTxSsdaU">在 YouTube 观看项目演示</a>
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details
+                class="disclosure archive-project"
+                id="project-mbti-personality-analysis-and-prediction"
+              >
+                <summary>MBTI 人格分析与预测</summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">
+                    EECS 6893 大数据分析小组课程项目
+                  </p>
+                  <img
+                    class="archive-image"
+                    src="/images/mbti.png"
+                    alt="MBTI 人格分析与预测项目预览"
+                    width="540"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul>
+                    <li>
+                      全部源码见
+                      <a
+                        href="https://github.com/Yutao-Zhou/EECS_6893_Big_Data_Analytics/tree/main/Finala_Project_Web_Application"
+                        >GitHub 仓库</a
+                      >。
+                    </li>
+                    <li>
+                      开发了根据用户推文预测其人格类型的网页应用。
+                    </li>
+                    <li>
+                      使用 MBTI 人格数据集训练机器学习模型。
+                    </li>
+                    <li>
+                      后端使用 Flask，前端使用 HTML 和 CSS。输入用户名后，通过 Twitter API（Tweepy）获取推文，经数据处理后由预训练模型预测并展示结果。
+                    </li>
+                    <li>
+                      更多细节见
+                      <a
+                        href="/files/EECS6893_Big_Data_Analysis_Final_Report.pdf"
+                        >结课报告</a
+                      >。
+                    </li>
+                    <li>
+                      <a href="https://youtu.be/aFgrYO8kDU4">在 YouTube 观看结课汇报</a>
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details
+                class="disclosure archive-project"
+                id="project-adaptive-bitrate-video-streaming"
+              >
+                <summary>自适应码率视频流</summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">
+                    CSEE 4119 计算机网络个人课程项目
+                  </p>
+                  <img
+                    class="archive-image"
+                    src="/images/Adaptive_Bitrate_Video_Streaming.png"
+                    alt="自适应码率视频流项目预览"
+                    width="540"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul>
+                    <li>
+                      项目目标是在网络吞吐量变化时，让用户仍能流畅观看视频。
+                    </li>
+                    <li>
+                      开发了一个代理，作为服务端接收浏览器请求，持续测量客户端吞吐量，再作为客户端向视频服务器请求适合当前带宽的码率分片。
+                    </li>
+                    <li>
+                      使用 TCP 监听套接字、连接套接字和多线程，支持多名用户同时播放。
+                    </li>
+                    <li>
+                      根据课程规定，源码保存在私有 GitHub 仓库中。
+                    </li>
+                    <li>
+                      <a href="https://youtu.be/Vh6L8rUFR2Y">在 YouTube 观看代理演示</a>
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details
+                class="disclosure archive-project"
+                id="project-my-own-internet"
+              >
+                <summary>搭建自己的互联网</summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">
+                    CSEE 4119 计算机网络个人课程项目
+                  </p>
+                  <img
+                    class="archive-image"
+                    src="/images/own_internet.png"
+                    alt="搭建自己的互联网项目预览"
+                    width="540"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul>
+                    <li>
+                      在自有自治系统中配置 OSPF 和 iBGP，连接 8 台路由器和 6 台主机。
+                    </li>
+                    <li>
+                      使用 eBGP 为与上游、客户和对等网络的自治系统间连接配置路由策略，包括无谷路由和客户优先路由（客户、对等网络、上游）。实施入站流量工程，让流量优先经由某个上游的一条链路，并在多个上游之间设置优先顺序。
+                    </li>
+                    <li>
+                      与同学共同搭建互联网拓扑，验证了路由策略并成功跨网络获取数据。
+                    </li>
+                    <li>
+                      根据课程规定，源码不可公开。
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details
+                class="disclosure archive-project"
+                id="project-swin-transformer-paper-reimplementation"
+              >
+                <summary>复现 Swin Transformer 论文</summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">
+                    ECBM 4040 深度学习与神经网络个人课程项目
+                  </p>
+                  <img
+                    class="archive-image"
+                    src="/images/attention.png"
+                    alt="Swin Transformer 论文复现项目预览"
+                    width="540"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul>
+                    <li>
+                      复现了完整的 Swin Transformer 架构。
+                    </li>
+                    <li>
+                      在 CIFAR-100 上测试，准确率为 46.7%。受算力限制，训练使用的数据集远小于原论文使用的数据集。
+                    </li>
+                    <li>
+                      更多细节见
+                      <a href="/files/E4040_2022Fall_DLNN_report_yz4359.pdf"
+                        >结课报告</a
+                      >。
+                    </li>
+                    <li>
+                      根据课程规定，源码保存在私有 GitHub 仓库中。
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details
+                class="disclosure archive-project"
+                id="project-graphql-api-for-opensea-smart-contract"
+              >
+                <summary>OpenSea 智能合约的 GraphQL API</summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">
+                    ELEN 6883 区块链技术课程项目
+                  </p>
+                  <img
+                    class="archive-image"
+                    src="/images/cu.png"
+                    alt="OpenSea 智能合约 GraphQL API 项目预览"
+                    width="540"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul>
+                    <li>
+                      编写了一个 Subgraph（GraphQL API），用户无需了解合约的底层实现即可与 OpenSea 智能合约交互。
+                    </li>
+                    <li>
+                      支持通过 GraphQL 查询 OpenSea 智能合约上的 NFT 信息、挂单、转移记录和出价。
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details
+                class="disclosure archive-project"
+                id="project-introduction-to-scientific-computing-laboratories"
+              >
+                <summary>
+                  科学计算入门实验
+                </summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">PHYS 129L 课程项目</p>
+                  <img
+                    class="archive-image"
+                    src="/images/cu.png"
+                    alt="科学计算入门实验项目预览"
+                    width="540"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul>
+                    <li>
+                      使用 Python 处理字符串和异常，练习继承，并根据输入计算儒略日。
+                    </li>
+                    <li>
+                      计算复平面上的数值，绘制分形图像，并生成可旋转的三维艾里斑图。
+                    </li>
+                    <li>
+                      练习离散傅里叶变换、傅里叶分析算法及绘图方法。
+                    </li>
+                    <li>
+                      练习高斯近似、数值积分算法与蒙特卡洛模拟。
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details
+                class="disclosure archive-project"
+                id="project-auroral-morphology-classification-based-on-unsupervised-clustering"
+              >
+                <summary>
+                  基于无监督聚类的极光形态分类
+                </summary>
+                <div class="detail-body">
+                  <p class="detail-subtitle">
+                    导师为中国科学院国家空间科学中心的 Ziming Zou 教授
+                  </p>
+                  <img
+                    class="archive-image"
+                    src="/images/cu.png"
+                    alt="基于无监督聚类的极光形态分类项目预览"
+                    width="540"
+                    height="300"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <ul>
+                    <li>
+                      学习无监督聚类的基本原理，以及 KNN 和 K-means 算法的细节。
+                    </li>
+                    <li>
+                      学习调用 scikit-learn 机器学习库中的算法。
+                    </li>
+                    <li>
+                      查阅全天空成像中极光观测图像的形态分类文献，并收集极光图像的数据来源。
+                    </li>
+                    <li>
+                      编写了极光图像形态的无监督聚类流程。
+                    </li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section
+        class="experience-section"
+        id="experience"
+        aria-labelledby="experience-heading"
+      >
+        <div class="section-heading">
+          <h2 class="section-label" id="experience-heading">
+            <span>02 /</span> 工作经历
+          </h2>
+          <a href="/files/Yutao_Zhou_SDE_Resume.pdf">下载英文简历</a>
+        </div>
+        <div class="experience-lead">
+          <div>
+            <h3>亚马逊云科技（AWS）</h3>
+            <p class="role">软件开发工程师 II</p>
+            <p class="career-progression">
+              实习生（2023）→ 软件开发工程师（2024）→ 软件开发工程师 II（2025）
+            </p>
+            <p class="description">
+              2026 年，我所在的团队从架构层面重建了工作流编排服务，通过全新的工作流决策组件增强稳定性，并增加了多区域冗余。
+            </p>
+          </div>
+          <p class="role-date">
+            2023 年至今
+            <span class="tenure-note">实习及全职</span>
+          </p>
+        </div>
+        <details class="disclosure" id="career-history">
+          <summary>职业历程与早期经历</summary>
+          <div class="experience-history">
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >亚马逊云科技（AWS）<small
+                    >软件开发工程师 II · 加州圣克拉拉 · 2025 年 10 月至今</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <p class="detail-subtitle">2026 年团队重点</p>
+                <ul>
+                  <li>
+                    从架构层面重新设计并重建工作流编排服务。
+                  </li>
+                  <li>
+                    开发新的工作流决策组件，提高服务稳定性。
+                  </li>
+                  <li>
+                    增加多区域冗余，增强服务韧性。
+                  </li>
+                </ul>
+                <p class="detail-subtitle">团队背景</p>
+                <ul>
+                  <li>
+                    团队负责改进亚马逊数据中心网络的扩容和退役流程，协助网络开发工程师尽可能实现自动化，使亚马逊各业务的数据中心容量能够弹性伸缩。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >亚马逊云科技（AWS）<small
+                    >软件开发工程师 · 加州圣克拉拉 · 2024 年 2 月至 2025 年 9 月</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    团队负责改进亚马逊数据中心网络的扩容和退役流程，协助网络开发工程师尽可能实现自动化，使亚马逊各业务的数据中心容量能够弹性伸缩。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >亚马逊云科技（AWS）<small
+                    >软件开发工程实习生 · 加州圣克拉拉 · 2023 年 5 月至 8 月</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    构建了智能重启和主机监控系统，检查全球设备的状态，并按可调速率和设置重启符合条件的设备。通过对主机（如 BMC、VPC 状态）和站点健康状况进行多重检查，避免重启影响服务。系统已部署到超过 1 万台生产设备。
+                  </li>
+                  <li>
+                    改善了设备健康状况，减少了运维工作量。所有主机每 14 天修补或更新一次。
+                  </li>
+                  <li>
+                    独立完成项目，覆盖设计评审、实现、单元和集成测试、代码评审、监控流程搭建及生产部署。
+                  </li>
+                  <li>
+                    使用 pytest 和 unittest 为 Python 包编写测试，使用 jtest 为 Java 包编写测试。涉及五个以上的 Python 或 Java 包，我编写的代码整体单元测试覆盖率超过 85%。
+                  </li>
+                  <li>
+                    发现其他团队的缺陷并协同其软件工程师修复，同时处理其他团队提出的共享包需求。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >Deepchem Co., Ltd.<small
+                    >Python 实习生 · 中国北京 · 2022 年 2 月至 5 月</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    设计并实现计算任务分发系统，由分发服务器向不同计算服务器派发任务。团队共四人，包括一名负责人。
+                  </li>
+                  <li>
+                    与前端团队和其他同事配合开发网页平台，代表团队与管理层沟通，并在一个月内完成平台开发。
+                  </li>
+                  <li>
+                    在平台上检查任务状态，通过 GET 请求处理用户手动停止任务，处理分发服务器离线等异常，并对四台计算服务器进行压力测试。
+                  </li>
+                  <li>
+                    使用 GET 和 POST 实时检查前端任务状态并提交计算日志。将所需计算结果打包后通过 POST 上传到分发服务器，生产环境最多处理 10 个任务。
+                  </li>
+                  <li>
+                    通过让计算服务器在非工作时段保持运行，将整体计算效率提高了 50% 至 200%。
+                  </li>
+                  <li>
+                    开发算法，根据含查询 ID 的 CSV 找出数据库中的缺失数据，执行数据过滤和对齐，并使用 Pybel（OpenBabel）提取三维笛卡尔坐标和 SMILES。
+                  </li>
+                  <li>
+                    独立搭建并维护 SQL 数据库。从 XYZ 和 CSV 文件提取数据、转换 SMILES，并在检查重复项后写入数据库。
+                  </li>
+                  <li>
+                    独立开发了基于套接字的自动检测算法，用于检查电脑与实验室设备的双向连接，一天内完成。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >Beijing MeiQuan Science and Technology Development Co.,
+                  Ltd.<small
+                    >兼职软件工程师及行政助理 · 美国远程 / 中国北京 · 2019 年 6 月至 2022 年 1 月</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    在交互式地图上展示客户分布。
+                    <a
+                      href="https://yutao-zhou.github.io/MQ_customer_visualization/"
+                      >查看客户地图</a
+                    >。使用 Google Maps API 进行地理编码并将结果保存为 JSON，以节省 API 配额。
+                  </li>
+                  <li>
+                    阅读产品 CAD 结构图和规格，提出优化建议，参与新产品开发，并向潜在客户介绍产品特性。
+                  </li>
+                  <li>
+                    使用 PowerPoint 和 LaTeX 远程制作公司及产品宣传册等资料。
+                  </li>
+                  <li>
+                    与客户讨论备选方案，包括如何解决项目中的问题。
+                  </li>
+                  <li>
+                    参与产品生产与发货。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >Research Institute of Nanjing Runnan Medical Electronics Co.,
+                  Ltd.<small
+                    >兼职助理 · 美国远程 · 2021 年 7 月至 8 月</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    使用 Python 收集临床数据并绘制信号波形，包括心电图（ECG）、机电薄膜心冲击图（BCG）和 LC BCG 等。
+                  </li>
+                  <li>
+                    通过寻找局部最大值识别信号峰值，计算并绘制峰间距，提取心电信号的逐拍心动周期。
+                  </li>
+                  <li>
+                    在有或没有同步心电信号作为参考的情况下，提取 BCG 信号的逐拍心动周期。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >UCSB Physics Circus<small
+                    >核心成员 · 加州大学圣巴巴拉分校 · 2020 年 9 月至 2021 年 12 月</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    通过 Zoom 为当地小学生讲授物理知识。
+                  </li>
+                  <li>
+                    共同设计气球热学实验，并为家庭实验网站制作了专题主页。https://circus.physics.ucsb.edu/home-experiments/
+                  </li>
+                  <li>
+                    曾多次获加州大学圣巴巴拉分校官方刊物 The Current 报道。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >加州大学圣巴巴拉分校文理学院<small
+                    >同伴学业顾问 · 加州大学圣巴巴拉分校 · 2020 年 3 月至 2021 年 12 月</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    为同学制定学习计划和选择课程提供建议。
+                  </li>
+                  <li>
+                    管理线上排队平台 Qless，处理学业进度审查和申请，说明表单流程及学院政策，并解答学生疑问，尤其是在疫情期间。
+                  </li>
+                  <li>
+                    管理学业咨询预约，提供详细的学习计划与进度审查，并解释可能的学业处分及其后果。
+                  </li>
+                </ul>
+              </div>
+            </details>
+            <details class="disclosure role-disclosure">
+              <summary>
+                <span class="role-title"
+                  >花旗银行<small
+                    >YTP 项目参与者 · 中国北京 · 2018 年 8 月</small
+                  ></span
+                >
+              </summary>
+              <div class="detail-body">
+                <ul>
+                  <li>
+                    向新客户介绍金融产品，并获得最佳客户服务奖。
+                  </li>
+                  <li>
+                    参加晨报会议，学习金融知识，并汇报小组项目。
+                  </li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </details>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-heading">
+        <div class="section-heading">
+          <h2 class="section-label" id="about-heading">
+            <span>03 /</span> 关于我
+          </h2>
+        </div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <h3>物理出身，<br />带着工程师的好奇心</h3>
+            <p>
+              我是 Yutao，一名在硅谷工作的 AI 原生软件工程师。我在 AWS 构建可靠的分布式系统。AI 是我日常工程工作的一部分，我也在探索如何用它开发实用的日常软件。
+            </p>
+            <p>
+              我在加州大学圣巴巴拉分校学习物理，随后到哥伦比亚大学攻读电气工程。无论是构建系统还是与人合作，我都保持好奇心、耐心和对细节的关注。
+            </p>
+          </div>
+          <div id="education">
+            <p class="education-label mono">教育背景</p>
+            <div class="education-item">
+              <h4>哥伦比亚大学</h4>
+              <p>电气工程硕士</p>
+              <p class="education-note">2022 年 9 月至 2023 年 12 月 · GPA 3.8 / 4.0</p>
+            </div>
+            <div class="education-item">
+              <h4>加州大学圣巴巴拉分校</h4>
+              <p>物理学学士</p>
+              <p class="education-note">
+                2018 年 9 月至 2021 年 12 月 · GPA 3.7 / 4.0<br />院长荣誉名单 · 2021 年冬季学期
+              </p>
+            </div>
+          </div>
+        </div>
+        <section class="credentials" id="mlu-training" aria-labelledby="mlu-heading">
+          <div class="credentials-header">
+            <div>
+              <p class="eyebrow">专业培训</p>
+              <h3 id="mlu-heading">亚马逊机器学习大学</h3>
+              <p class="credentials-description">
+                亚马逊内部 AI 培训项目。已完成三门课程，共 15 小时。
+              </p>
+            </div>
+            <a class="text-link" href="/files/mlu-transcript.pdf?v=83f668173f9f"
+              >查看成绩单（PDF）↗</a
+            >
+          </div>
+          <div class="credential-grid">
+            <article class="credential-card" id="mlu-agentic-ai">
+              <a
+                class="credential-preview"
+                href="/files/mlu-agentic-ai-essential-concepts-certificate.pdf"
+                aria-label="查看智能体 AI 开发基础概念课程证书（PDF）"
+                ><img
+                  src="/images/mlu-agentic-ai-essential-concepts-certificate.png"
+                  alt="Yutao Zhou 获得的智能体 AI 开发基础概念课程结业证书"
+                  width="1188"
+                  height="918"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <h4>智能体 AI 开发基础概念</h4>
+              <p class="credential-meta">2026 年 11 月 16 日 · 3 小时</p>
+              <a class="credential-link" href="/files/mlu-agentic-ai-essential-concepts-certificate.pdf"
+                >查看证书（PDF）↗</a
+              >
+            </article>
+            <article class="credential-card">
+              <a
+                class="credential-preview"
+                href="/files/mlu-ai-fundamentals-certificate.pdf"
+                aria-label="查看 AI 基础课程证书（PDF）"
+                ><img
+                  src="/images/mlu-ai-fundamentals-certificate.png"
+                  alt="Yutao Zhou 获得的 AI 基础课程结业证书"
+                  width="1188"
+                  height="918"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <h4>AI 基础</h4>
+              <p class="credential-meta">2026 年 11 月 15 日 · 5 小时</p>
+              <a class="credential-link" href="/files/mlu-ai-fundamentals-certificate.pdf"
+                >查看证书（PDF）↗</a
+              >
+            </article>
+            <article class="credential-card">
+              <a
+                class="credential-preview"
+                href="/files/mlu-day-one-machine-learning-certificate.pdf"
+                aria-label="查看机器学习入门课程证书（PDF）"
+                ><img
+                  src="/images/mlu-day-one-machine-learning-certificate.png"
+                  alt="Yutao Zhou 获得的机器学习入门课程结业证书"
+                  width="1188"
+                  height="918"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <h4>机器学习入门</h4>
+              <p class="credential-meta">2023 年 6 月 12 日 · 7 小时</p>
+              <a class="credential-link" href="/files/mlu-day-one-machine-learning-certificate.pdf"
+                >查看证书（PDF）↗</a
+              >
+            </article>
+          </div>
+        </section>
+        <section class="credentials" id="hackerrank-certifications" aria-labelledby="hackerrank-heading">
+          <div class="credentials-header">
+            <div>
+              <p class="eyebrow">技能认证</p>
+              <h3 id="hackerrank-heading">HackerRank</h3>
+              <p class="credentials-description">
+                五项已验证的技能认证，涵盖问题求解、Java、Python 和 SQL。
+              </p>
+            </div>
+          </div>
+          <ul class="credential-list">
+            <li class="credential-card">
+              <span class="credential-status">已验证</span>
+              <h4>问题求解（基础）</h4>
+              <p class="credential-meta">2023 年 11 月 30 日</p>
+              <a
+                class="credential-link"
+                href="https://www.hackerrank.com/certificates/0da76f59e67e"
+                aria-label="在 HackerRank 验证问题求解（基础）证书"
+                >在 HackerRank 验证 ↗</a
+              >
+            </li>
+            <li class="credential-card">
+              <span class="credential-status">已验证</span>
+              <h4>Java（基础）</h4>
+              <p class="credential-meta">2023 年 11 月 30 日</p>
+              <a
+                class="credential-link"
+                href="https://www.hackerrank.com/certificates/8236e33d5cdb"
+                aria-label="在 HackerRank 验证 Java（基础）证书"
+                >在 HackerRank 验证 ↗</a
+              >
+            </li>
+            <li class="credential-card">
+              <span class="credential-status">已验证</span>
+              <h4>SQL（中级）</h4>
+              <p class="credential-meta">2023 年 11 月 30 日</p>
+              <a
+                class="credential-link"
+                href="https://www.hackerrank.com/certificates/280d797a4028"
+                aria-label="在 HackerRank 验证 SQL（中级）证书"
+                >在 HackerRank 验证 ↗</a
+              >
+            </li>
+            <li class="credential-card">
+              <span class="credential-status">已验证</span>
+              <h4>SQL（基础）</h4>
+              <p class="credential-meta">2023 年 10 月 9 日</p>
+              <a
+                class="credential-link"
+                href="https://www.hackerrank.com/certificates/e7a0d0022787"
+                aria-label="在 HackerRank 验证 SQL（基础）证书"
+                >在 HackerRank 验证 ↗</a
+              >
+            </li>
+            <li class="credential-card">
+              <span class="credential-status">已验证</span>
+              <h4>Python（基础）</h4>
+              <p class="credential-meta">2023 年 10 月 9 日</p>
+              <a
+                class="credential-link"
+                href="https://www.hackerrank.com/certificates/262a533cb93a"
+                aria-label="在 HackerRank 验证 Python（基础）证书"
+                >在 HackerRank 验证 ↗</a
+              >
+            </li>
+          </ul>
+        </section>
+        <details class="disclosure toolkit" id="skills">
+          <summary>技术栈</summary>
+          <div class="toolkit-grid">
+            <div class="toolkit-group">
+              <h4>AI 与机器学习工程</h4>
+              <p>
+                PyTorch · TensorFlow · Hugging Face · LangChain · OpenAI API · 大语言模型（GPT、Claude、Llama）· 检索增强生成（RAG）· Transformer · 计算机视觉（OpenCV）· scikit-learn · 深度学习 · 强化学习 · MLOps · 模型部署 · 提示词工程
+              </p>
+            </div>
+            <div class="toolkit-group">
+              <h4>后端与云计算</h4>
+              <p>
+                Python · Java · Spring Boot · Django · Flask · FastAPI · AWS（S3、EC2、RDS、Lambda）· Google Cloud Platform（GCP）· Azure · Kubernetes · Docker · 微服务 · REST API · GraphQL · Apache Airflow
+              </p>
+            </div>
+            <div class="toolkit-group">
+              <h4>前端与全栈开发</h4>
+              <p>
+                React.js · JavaScript · TypeScript · HTML/CSS · Next.js · 全栈开发 · D3.js · Streamlit
+              </p>
+            </div>
+            <div class="toolkit-group">
+              <h4>数据与分析</h4>
+              <p>
+                SQL（MySQL、PostgreSQL）· NoSQL（MongoDB、DynamoDB）· 图数据库（Neo4j）· Spark/Hadoop · Pandas · NumPy · Dask · 大数据分析 · 流数据处理 · 数据可视化
+              </p>
+            </div>
+            <div class="toolkit-group">
+              <h4>DevOps 与测试</h4>
+              <p>
+                CI/CD · Git · Jenkins · pytest · unittest · JUnit · 集成测试 · 代码评审 · 设计评审 · Shell 脚本 · 监控与可观测性
+              </p>
+            </div>
+            <div class="toolkit-group">
+              <h4>其他技术</h4>
+              <p>
+                套接字编程 · 多线程与 AsyncIO · XML/JSON · 区块链与 Solidity · MATLAB · LaTeX · CAD 设计
+              </p>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section
+        class="contact-section"
+        id="contact"
+        aria-labelledby="contact-heading"
+      >
+        <div class="contact-heading">
+          <div>
+            <h2 id="contact-heading">
+              有新点子<br />想聊聊？ <span>欢迎联系我。</span>
+            </h2>
+            <p class="contact-direct">
+              <a href="mailto:yutaozhoucolumbia@gmail.com"
+                >yutaozhoucolumbia@gmail.com</a
+              >
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="button" href="mailto:yutaozhoucolumbia@gmail.com"
+              >给我发邮件
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+            <a
+              class="button button-secondary"
+              href="https://www.linkedin.com/in/yutao-zhou"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <details class="disclosure contact-expand">
+          <summary>更多联系方式</summary>
+          <div class="contact-content">
+            <div>
+              <ul class="contact-list" aria-label="联系方式">
+                <li>常驻加利福尼亚州圣克拉拉，邮编 95051</li>
+                <li>美国电话： <a href="tel:+18056371617">+1 805-637-1617</a></li>
+                <li>中国电话： <a href="tel:+8613520759678">+86 13520759678</a></li>
+                <li>
+                  学校邮箱：
+                  <a href="mailto:yz4359@columbia.edu">yz4359@columbia.edu</a>
+                </li>
+              </ul>
+              <div class="contact-socials">
+                <a href="https://leetcode.com/YutaoZhou/">LeetCode ↗</a
+                ><a href="https://www.facebook.com/yutao.zhou.3">Facebook ↗</a
+                ><a href="https://www.instagram.com/yutao_zhou_cu/"
+                  >Instagram ↗</a
+                >
+              </div>
+            </div>
+            <form
+              class="contact-form"
+              method="POST"
+              action="https://formspree.io/f/xoqyrzne"
+            >
+              <input
+                type="hidden"
+                name="_subject"
+                value="Contact request from personal website"
+              /><label for="contact-email">你的邮箱</label
+              ><input
+                id="contact-email"
+                name="_replyto"
+                type="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              /><label for="contact-message">你的留言</label
+              ><textarea
+                id="contact-message"
+                name="message"
+                placeholder="你想聊些什么？"
+                required
+              ></textarea
+              ><label><input type="checkbox" required style="display:inline-block;width:auto;margin-right:.5em">我同意通过 Formspree 发送我的邮箱地址和留言，以便 Yutao Zhou 回复。 <a href="/privacy.html#zh">隐私与数据使用</a></label>
+              <button class="button" type="submit">
+                发送留言
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </details>
+      </section>
+    </main>
+    <footer class="site-footer container">
+      <div class="footer-inner">
+        <div class="footer-links">
+          <a href="https://github.com/Yutao-Zhou">GitHub</a
+          ><a href="https://www.linkedin.com/in/yutao-zhou">LinkedIn</a
+          ><a href="/legacy.html">旧版网站（英文）↗</a
+          ><a href="#main-content">返回顶部 ↑</a>
+        </div>
+      </div>
+      <section id="yz-site-policy" aria-label="网站说明">
+        <p>© 2026 Yutao Zhou。第三方材料的权利归各自权利人所有。</p>
+        <p>这是个人网站，观点仅代表本人。项目与简历信息可能更新。</p>
+        <a href="/privacy.html#zh">隐私与数据使用</a> · <a href="/analytics-settings.html">访问统计设置</a>
+      </section>
+    </footer>
+  </body>
+</html>
