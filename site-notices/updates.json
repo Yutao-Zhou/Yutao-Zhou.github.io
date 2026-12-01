@@ -14,6 +14,165 @@
         "title": "新增站点通知和功能更新记录",
         "summary": "打开「通知与更新」即可查看站点公告和功能变更。重要通知会显示在页面顶部。"
       }
+    },
+    {
+      "id": "2026-11-27-bilingual-homepage",
+      "date": "2026-11-27",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "中文版个人主页",
+        "summary": "主页新增完整的中文页面，可以在中英文之间切换并保留语言偏好。"
+      },
+      "en": {
+        "title": "Chinese portfolio homepage",
+        "summary": "The homepage gained a full Chinese edition and a language switch that remembers your preference."
+      },
+      "sourceCommits": [
+        "0301c610d71a2d533a4de075e1bf2a4008444cbe"
+      ]
+    },
+    {
+      "id": "2026-11-19-privacy-and-analytics",
+      "date": "2026-11-19",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "隐私说明与访问统计设置",
+        "summary": "新增隐私与数据使用说明和统计设置页，访问统计需要访客主动同意。"
+      },
+      "en": {
+        "title": "Privacy and analytics preferences",
+        "summary": "Added a privacy and data use page and made analytics opt-in through a visitor settings page."
+      },
+      "sourceCommits": [
+        "af30f1cd21095e16f36463498d3bd5a9d69d44b5"
+      ]
+    },
+    {
+      "id": "2026-11-18-earnings-project",
+      "date": "2026-11-18",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "项目库新增 Earnings Lens",
+        "summary": "个人主页加入季度财报研究项目和访问入口。"
+      },
+      "en": {
+        "title": "Earnings Lens in the project library",
+        "summary": "Added the quarterly earnings research project and a link to open it."
+      },
+      "sourceCommits": [
+        "054fd83e035957ae37ec69fd2e0c9e9685518483"
+      ]
+    },
+    {
+      "id": "2026-11-15-resume-and-certificates",
+      "date": "2026-11-15",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "简历入口与技能证书",
+        "summary": "简化简历下载入口，在主页集中展示可查看的课程和技能证书。"
+      },
+      "en": {
+        "title": "Résumé and skills certificates",
+        "summary": "Simplified résumé navigation and added links to course and skills certificates."
+      },
+      "sourceCommits": [
+        "6a2b2a5bbd72ebf419d7902a28a382257ea36266",
+        "60d7adcf897e4942a40da2148e741176c97cdab1",
+        "67118e22d2a057403b964e36dd733a71edeaf3d6",
+        "d4da7ace9a299ad94e31815f3e185a683de074cc"
+      ]
+    },
+    {
+      "id": "2026-11-13-nestwise-project",
+      "date": "2026-11-13",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "项目库新增栖算 Nestwise",
+        "summary": "个人主页加入房贷规划工具的简介、预览和访问入口。"
+      },
+      "en": {
+        "title": "Nestwise in the project library",
+        "summary": "Added a preview and direct link to the mortgage planner."
+      },
+      "sourceCommits": [
+        "51e013887b9854b827bed4f6da7d77c4cbd3134d"
+      ]
+    },
+    {
+      "id": "2026-11-04-portfolio-redesign",
+      "date": "2026-11-04",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "个人主页改版",
+        "summary": "加入作品精选、项目库和深浅色主题，在项目区新增美股晨报入口。旧版简历页面移到独立地址。"
+      },
+      "en": {
+        "title": "Portfolio redesign",
+        "summary": "Added featured work, a project library and light and dark themes, with a link to the Morning Brief and a separate address for the legacy résumé."
+      },
+      "sourceCommits": [
+        "9d4025ec751f5005c620cb319c31102d699d6ade",
+        "18522f56c8525b7044c7d41dfa5312cc8af60981"
+      ]
+    },
+    {
+      "id": "2026-02-14-personal-domain",
+      "date": "2026-02-14",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "个人网站迁移到独立域名",
+        "summary": "简历主页迁到 yutaozhou.com，旧的 /CV/ 入口自动跳转过去。"
+      },
+      "en": {
+        "title": "Portfolio moved to its own domain",
+        "summary": "The résumé site moved to yutaozhou.com and the old /CV/ entry began redirecting there."
+      },
+      "sourceCommits": [
+        "1dda2e0d1df09327f44b0ffc208d05ff151009f4",
+        "bb51921a4aae1b057caed5681d335cb5b2914bf8",
+        "CV@2e14ba5b32f0118852b31bc97d43ed5c07dc4101"
+      ]
+    },
+    {
+      "id": "2021-11-17-legacy-resume-download",
+      "date": "2021-11-17",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "旧版主页新增简历下载",
+        "summary": "旧版个人主页加入 PDF 简历和下载入口。"
+      },
+      "en": {
+        "title": "Résumé download on the legacy site",
+        "summary": "Added a downloadable PDF résumé to the original personal site."
+      },
+      "sourceCommits": [
+        "CV@7ed3097fb8005231ad069a98fa2e514567a02071"
+      ]
+    },
+    {
+      "id": "2021-09-24-legacy-portfolio-beta",
+      "date": "2021-09-24",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "个人主页早期版本",
+        "summary": "早期个人网站上线，展示个人介绍、工作经历、教育背景和项目。"
+      },
+      "en": {
+        "title": "Early portfolio release",
+        "summary": "The original site featured a profile, work experience, education and projects."
+      },
+      "sourceCommits": [
+        "CV@71a9f6720657d860389f27097310b1a74d899592"
+      ]
     }
   ]
 }
