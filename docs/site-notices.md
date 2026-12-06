@@ -25,7 +25,7 @@
 }
 ```
 
-- `sites: ["*"]` 向所有已接入站点发布。也可以填一个或多个站点 ID，例如 `["finance", "portfolio"]`。公开站点 ID 包括 `portfolio`、`finance`、`earnings-lens`、`nestwise`、`showroom`、`cv-zh`、`javascript-apps`、`calculator`、`customer-map`、`subway` 和 `public-status`。
+- `sites: ["*"]` 向所有已接入站点发布。也可以填一个或多个站点 ID，例如 `["beyond-the-sticker"]` 只发给 Beyond the Sticker。公开站点 ID 包括 `portfolio`、`finance`、`earnings-lens`、`nestwise`、`showroom`、`cv-zh`、`javascript-apps`、`calculator`、`customer-map`、`subway`、`public-status` 和 `beyond-the-sticker`。
 - `banner: true` 显示页顶横幅。去掉该字段可只在「通知与更新」中展示。`pinned: true` 提高展示顺序。
 - `startsAt` 和 `expiresAt` 可省略。使用带时区的 ISO 时间。到期后横幅自动隐藏，历史仍可查看。立即撤下横幅时可改为 `banner: false`，需要移除内容时再删除对应条目。
 - `id` 需要唯一，由小写英文字母、数字和连字符组成。文字纠错沿用原 ID，需要重新提醒时使用新 ID。可用 `body` 添加详细说明，值为段落字符串数组。
