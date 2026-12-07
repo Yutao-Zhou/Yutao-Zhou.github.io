@@ -152,11 +152,11 @@ describe('Portfolio themes and navigation', () => {
   });
 
   test('opens the project library and nested details for a direct project link', () => {
-    history.replaceState(null, '', '/#project-nyc-subway-traffic-analysis');
+    history.replaceState(null, '', '/#project-beyond-the-sticker');
     start();
     expect(document.getElementById('project-library')).toHaveAttribute('open');
     expect(
-      document.getElementById('project-nyc-subway-traffic-analysis')
+      document.getElementById('project-beyond-the-sticker')
     ).toHaveAttribute('open');
   });
 
@@ -179,7 +179,7 @@ describe('Portfolio themes and navigation', () => {
     expect(chinese.documentElement.lang).toBe('zh-CN');
     document.documentElement.innerHTML = chineseHtml.slice(chineseHtml.indexOf('<head>'));
     document.documentElement.lang = chinese.documentElement.lang;
-    const project = '#project-nyc-subway-traffic-analysis';
+    const project = '#project-beyond-the-sticker';
     history.replaceState(null, '', `/zh/${project}`);
     start();
     expect(languageHref()).toBe(pageUrl(`/${project}`));

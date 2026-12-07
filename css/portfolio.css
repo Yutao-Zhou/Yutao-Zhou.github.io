@@ -464,70 +464,6 @@ details[id] {
 .feature-screen:hover img {
   transform: scale(1.025);
 }
-.project-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 30px;
-  margin-top: 33px;
-}
-.project-card {
-  min-width: 0;
-  border-top: 1px solid var(--line);
-  padding-top: 17px;
-}
-.project-title {
-  display: flex;
-  align-items: start;
-  justify-content: space-between;
-  gap: 20px;
-}
-.project-card h3 {
-  font-size: 21px;
-  line-height: 1.4;
-  font-weight: 800;
-  letter-spacing: -0.7px;
-}
-.project-title > a {
-  color: var(--accent);
-  font-size: 11px;
-  line-height: 1.8;
-}
-.project-card > p {
-  color: var(--muted);
-  margin: 6px 0 9px;
-  font-size: 12px;
-}
-.project-visual {
-  display: block;
-  margin-top: 19px;
-  background: var(--subtle);
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  overflow: hidden;
-}
-.project-visual > img,
-.project-visual > svg {
-  display: block;
-  width: 100%;
-  aspect-ratio: 2.05;
-  object-fit: cover;
-  object-position: top;
-  transition: transform 400ms;
-}
-.project-visual:hover > img,
-.project-visual:hover > svg {
-  transform: scale(1.025);
-}
-.project-footnote {
-  display: flex;
-  gap: 18px;
-  margin-top: 12px;
-  color: var(--muted);
-  font-size: 10px;
-}
-.project-footnote a:hover {
-  color: var(--accent);
-}
 .disclosure {
   border-bottom: 1px solid var(--line);
 }
@@ -1157,21 +1093,6 @@ summary::-webkit-details-marker {
   }
   .feature-visual {
     padding: 0 16px 16px;
-  }
-  .project-pair {
-    gap: 28px;
-    grid-template-columns: 1fr;
-    margin-top: 28px;
-  }
-  .project-card h3 {
-    font-size: 20px;
-  }
-  .project-card > p {
-    font-size: 13px;
-  }
-  .project-visual > img,
-  .project-visual > svg {
-    aspect-ratio: 1.85;
   }
   .experience-section,
   .about-section,

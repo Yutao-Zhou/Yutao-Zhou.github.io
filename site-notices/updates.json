@@ -2,6 +2,20 @@
   "version": 1,
   "entries": [
     {
+      "id": "2026-12-06-beyond-the-sticker-portfolio",
+      "date": "2026-12-06",
+      "category": "feature",
+      "notify": false,
+      "en": {
+        "title": "Beyond the Sticker joins the portfolio",
+        "summary": "Open Beyond the Sticker from Selected work to compare the monthly and total costs of buying with cash, financing, leasing, or buying used."
+      },
+      "zh": {
+        "title": "精选项目新增 Beyond the Sticker",
+        "summary": "在「精选项目」打开用车总账，比较全款购车、贷款购车、租赁和购买二手车的月均与全期成本。"
+      }
+    },
+    {
       "id": "2026-11-30-site-notices",
       "date": "2026-11-30",
       "category": "feature",
